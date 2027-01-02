@@ -1,0 +1,27 @@
+(header "symbol" (version "1.1"))
+(symbol
+	(rect 16 16 168 96)
+	(text "reset_sync" (rect 5 0 69 12)(font "Arial" ))
+	(text "rstgen" (rect 8 64 48 76)(font "Arial" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "clk" (rect 0 0 22 12)(font "Arial" ))(text "clk" (rect 21 26 43 38)(font "Arial" ))
+		(line (pt 0 32)(pt 16 32))
+	)
+	(port
+		(pt 0 48)
+		(input)
+		(text "rst_n" (rect 0 0 34 12)(font "Arial" ))(text "rst_n" (rect 21 42 55 54)(font "Arial" ))
+		(line (pt 0 48)(pt 16 48))
+	)
+	(port
+		(pt 152 32)
+		(output)
+		(text "rst" (rect 0 0 22 12)(font "Arial" ))(text "rst" (rect 109 26 131 38)(font "Arial" ))
+		(line (pt 152 32)(pt 136 32))
+	)
+	(drawing
+		(rectangle (rect 16 16 136 64))
+	)
+)
