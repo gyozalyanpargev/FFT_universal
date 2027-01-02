@@ -1,0 +1,17 @@
+# Quartus
+cyclone/db/
+cyclone/incremental_db/
+cyclone/output_files/
+cyclone/*.qws
+cyclone/greybox_tmp/
+# ModelSim
+cyclone/sim/work/
+cyclone/sim/transcript
+cyclone/sim/*.wlf
+cyclone/sim/*.vvp
+# Python
+__pycache__/
+*.py[cod]
+# test programs
+stm32/test/test_link
+stm32/test/test_link.exe
